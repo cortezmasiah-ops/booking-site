@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Booking Request</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #f7f7f7;
+  margin: 0;
+}
+
+.container {
+  max-width: 500px;
+  margin: 40px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+  margin-bottom: 15px;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0 16px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #ff385c;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #e03150;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>🏡 Booking Request</h2>
+
+<!-- REAL FORM (THIS SENDS TO YOUR EMAIL) -->
+<form action="https://formspree.io/f/xgodzokg" method="POST">
+
+  <label>Check-in</label>
+  <input type="date" name="check_in" required>
+
+  <label>Check-out</label>
+  <input type="date" name="check_out" required>
+
+  <label>Number of Guests</label>
+  <input type="number" name="guests" required>
+
+  <label>Full Name</label>
+  <input type="text" name="full_name" required>
+
+  <label>Email</label>
+  <input type="email" name="email" required>
+
+  <label>Phone Number</label>
+  <input type="tel" name="phone">
+
+  <label>Purpose of Stay</label>
+  <select name="purpose">
+    <option>Vacation</option>
+    <option>Business</option>
+    <option>Event</option>
+  </select>
+
+  <label>Message to Host</label>
+  <textarea name="message"></textarea>
+
+  <button type="submit">Request to Book</button>
+
+</form>
+
+</div>
+
+</body>
+</html> 
